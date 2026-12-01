@@ -828,6 +828,9 @@
     - Troubleshooting Github Actions Data And Database Health
       * [Troubleshooting {% data variables.product.prodname_actions %} data and database health](admin/troubleshooting-your-instance/troubleshooting-github-actions-data-and-database-health/index.md)
       * [Truncating MSSQL Transaction Logs](admin/troubleshooting-your-instance/troubleshooting-github-actions-data-and-database-health/truncating-mssql-transaction-logs.md)
+    - Troubleshooting High Availability And Replication
+      * [Git Replication Out Of Sync Because Of A Retired Node](admin/troubleshooting-your-instance/troubleshooting-high-availability-and-replication/git-replication-out-of-sync-because-of-a-retired-node.md)
+      * [Troubleshooting High Availability And Replication](admin/troubleshooting-your-instance/troubleshooting-high-availability-and-replication/index.md)
     - Troubleshooting Instance Configuration
       * [Clock Drift From Unreachable NTP Servers](admin/troubleshooting-your-instance/troubleshooting-instance-configuration/clock-drift-from-unreachable-ntp-servers.md)
       * [Troubleshooting Instance Configuration](admin/troubleshooting-your-instance/troubleshooting-instance-configuration/index.md)
@@ -843,6 +846,7 @@
     - Troubleshooting Upgrades And Migrations
       * [Troubleshooting Upgrades And Migrations](admin/troubleshooting-your-instance/troubleshooting-upgrades-and-migrations/index.md)
       * [Pending Reboot After A Hotpatch](admin/troubleshooting-your-instance/troubleshooting-upgrades-and-migrations/pending-reboot-after-a-hotpatch.md)
+      * [Upgrade Package Fails Signing Key Verification](admin/troubleshooting-your-instance/troubleshooting-upgrades-and-migrations/upgrade-package-fails-signing-key-verification.md)
     * [Troubleshooting Your Instance](admin/troubleshooting-your-instance/index.md)
   - Upgrading Your Instance
     - Performing An Upgrade
@@ -3418,6 +3422,7 @@
     * [Managing The Forking Policy For Your Organization](organizations/managing-organization-settings/managing-the-forking-policy-for-your-organization.md)
     * [Managing The Publication Of Git Hub Pages Sites For Your Organization](organizations/managing-organization-settings/managing-the-publication-of-github-pages-sites-for-your-organization.md)
     * [Managing Updates From Accounts Your Organization Sponsors](organizations/managing-organization-settings/managing-updates-from-accounts-your-organization-sponsors.md)
+    * [Organization And Enterprise Account Limits](organizations/managing-organization-settings/organization-and-enterprise-account-limits.md)
     * [Renaming An Organization](organizations/managing-organization-settings/renaming-an-organization.md)
     * [Restricting Deploy Keys In Your Organization](organizations/managing-organization-settings/restricting-deploy-keys-in-your-organization.md)
     * [Restricting Repository Creation In Your Organization](organizations/managing-organization-settings/restricting-repository-creation-in-your-organization.md)
