@@ -797,6 +797,7 @@
       * [Generating A Health Check For Your Enterprise](admin/monitoring-and-managing-your-instance/monitoring-your-instance/generating-a-health-check-for-your-enterprise.md)
       * [Monitoring Your Instance](admin/monitoring-and-managing-your-instance/monitoring-your-instance/index.md)
       * [Monitoring Using SNMP](admin/monitoring-and-managing-your-instance/monitoring-your-instance/monitoring-using-snmp.md)
+      * [Monitoring Your Instance With Git Hub Enterprise Monitor](admin/monitoring-and-managing-your-instance/monitoring-your-instance/monitoring-your-instance-with-ghe-monitor.md)
       * [Recommended Alert Thresholds](admin/monitoring-and-managing-your-instance/monitoring-your-instance/recommended-alert-thresholds.md)
       * [Troubleshooting Resource Allocation Problems](admin/monitoring-and-managing-your-instance/monitoring-your-instance/troubleshooting-resource-allocation-problems.md)
     - Multiple Data Disks
