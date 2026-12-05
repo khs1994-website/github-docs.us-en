@@ -1373,6 +1373,7 @@
       * [Resolving A Block On Your Pull Request](code-security/how-tos/maintain-quality-code/unblock-your-pr.md)
       * [Viewing and managing {% data variables.product.prodname_code_quality %} costs](code-security/how-tos/maintain-quality-code/view-and-manage-cost.md)
       * [Viewing Code Coverage On Pull Requests](code-security/how-tos/maintain-quality-code/view-coverage-on-prs.md)
+      * [Viewing Code Coverage For Your Repository](code-security/how-tos/maintain-quality-code/view-repository-coverage.md)
     - Manage Security Alerts
       - Manage Code Scanning Alerts
         * [Assessing Code Scanning Alerts For Your Repository](code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/assess-alerts.md)
@@ -2573,12 +2574,14 @@
       * [Git Hub Copilot CLI Programmatic Reference](copilot/reference/copilot-cli-reference/cli-programmatic-reference.md)
       * [{% data variables.copilot.copilot_cli_short %} reference](copilot/reference/copilot-cli-reference/index.md)
     - Copilot Usage Metrics
-      * [Data Available In Copilot Usage Metrics](copilot/reference/copilot-usage-metrics/copilot-usage-metrics.md)
+      * [Copilot AI Adoption Phases](copilot/reference/copilot-usage-metrics/ai-adoption-phases.md)
+      * [Copilot Dashboard Metrics](copilot/reference/copilot-usage-metrics/copilot-usage-metrics.md)
       * [Example Schema For Copilot Usage Metrics](copilot/reference/copilot-usage-metrics/example-schema.md)
       * [Git Hub Copilot Usage Metrics](copilot/reference/copilot-usage-metrics/index.md)
       * [Industry Comparisons For Copilot Usage Metrics](copilot/reference/copilot-usage-metrics/industry-comparisons.md)
       * [Interpreting Usage And Adoption Metrics For Git Hub Copilot](copilot/reference/copilot-usage-metrics/interpret-copilot-metrics.md)
       * [Lines Of Code Metrics](copilot/reference/copilot-usage-metrics/lines-of-code-metrics.md)
+      * [Copilot Usage Metrics API And Export Fields](copilot/reference/copilot-usage-metrics/metrics-api-fields.md)
       * [Reconciling Copilot Usage Metrics Across Dashboards AP Is And Reports](copilot/reference/copilot-usage-metrics/reconciling-usage-metrics.md)
       * [Repository Insights Metrics](copilot/reference/copilot-usage-metrics/repository-insights-metrics.md)
       * [Team Level Copilot Usage Metrics](copilot/reference/copilot-usage-metrics/team-level-metrics.md)
@@ -3321,6 +3324,10 @@
     * [Adding An Open Source Project](nonprofit/contributing-to-open-source-for-good/adding-an-open-source-project.md)
     * [Contributing To An Open Source For Good Project](nonprofit/contributing-to-open-source-for-good/contributing-to-an-open-source-for-good-project.md)
     * [Open Source Projects For Good](nonprofit/contributing-to-open-source-for-good/index.md)
+  - Developer Pack
+    * [About The Git Hub Nonprofit Developer Pack](nonprofit/developer-pack/about-the-github-nonprofit-developer-pack.md)
+    * [Claiming And Accessing Offers From The Git Hub Nonprofit Developer Pack](nonprofit/developer-pack/claim-or-access-an-offer.md)
+    * [Git Hub Nonprofit Developer Pack](nonprofit/developer-pack/index.md)
   - Nonprofit Enterprise Plan
     * [Getting Started With Discounted Git Hub Enterprise Cloud](nonprofit/nonprofit-enterprise-plan/getting-started-with-discounted-github-enterprise-cloud.md)
     * [Git Hub Enterprise Cloud For Nonprofits](nonprofit/nonprofit-enterprise-plan/index.md)
