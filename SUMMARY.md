@@ -835,6 +835,9 @@
     - Troubleshooting Instance Configuration
       * [Clock Drift From Unreachable NTP Servers](admin/troubleshooting-your-instance/troubleshooting-instance-configuration/clock-drift-from-unreachable-ntp-servers.md)
       * [Troubleshooting Instance Configuration](admin/troubleshooting-your-instance/troubleshooting-instance-configuration/index.md)
+    - Troubleshooting Instance Services And Availability
+      * [Troubleshooting Instance Services And Availability](admin/troubleshooting-your-instance/troubleshooting-instance-services-and-availability/index.md)
+      * [SSH Connections Reset By A Network Device](admin/troubleshooting-your-instance/troubleshooting-instance-services-and-availability/ssh-connections-reset-by-a-network-device.md)
     - Troubleshooting Search Webhooks And Background Jobs
       * [Troubleshooting Search Webhooks And Background Jobs](admin/troubleshooting-your-instance/troubleshooting-search-webhooks-and-background-jobs/index.md)
       * [Webhook Deliveries Stuck In The Job Queue](admin/troubleshooting-your-instance/troubleshooting-search-webhooks-and-background-jobs/webhook-deliveries-stuck-in-the-job-queue.md)
@@ -2184,6 +2187,7 @@
     * [Quickstart For Using Git Hub Copilot In Your IDE](copilot/get-started/quickstart-for-using-github-copilot-in-your-ide.md)
     * [Quickstart for using GitHub Copilot on GitHub.com](copilot/get-started/quickstart-for-using-github-copilot-on-github-com.md)
     * [Build Your First Copilot Powered App](copilot/get-started/sdk-quickstart.md)
+    * [What Changed With Copilot In The Cloud](copilot/get-started/whats-changing-with-copilot-in-the-cloud.md)
     * [What S Changing With Git Hub Enterprise And Copilot Billing](copilot/get-started/whats-changing-with-github-enterprise-and-copilot.md)
     * [Where To Use Git Hub Copilot](copilot/get-started/where-to-use-github-copilot.md)
   - How Tos
