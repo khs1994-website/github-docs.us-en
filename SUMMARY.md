@@ -869,6 +869,7 @@
     - Troubleshooting Upgrades
       * [Troubleshooting Upgrades](admin/upgrading-your-instance/troubleshooting-upgrades/index.md)
       * [Known Issues With Upgrades To Your Instance](admin/upgrading-your-instance/troubleshooting-upgrades/known-issues-with-upgrades-to-your-instance.md)
+      * [Recovering From The MSSQL CU 28 Update](admin/upgrading-your-instance/troubleshooting-upgrades/recovering-from-the-mssql-cu28-update.md)
       * [Restoring From A Failed Upgrade](admin/upgrading-your-instance/troubleshooting-upgrades/restoring-from-a-failed-upgrade.md)
       * [Rotating The Signing Key For Upgrade Packages](admin/upgrading-your-instance/troubleshooting-upgrades/rotating-the-signing-key-for-upgrade-packages.md)
   * [Git Hub Enterprise Server Releases](admin/all-releases.md)
