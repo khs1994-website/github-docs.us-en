@@ -856,7 +856,6 @@
     - Performing An Upgrade
       * [Automating An Upgrade](admin/upgrading-your-instance/performing-an-upgrade/automating-an-upgrade.md)
       * [Performing An Upgrade](admin/upgrading-your-instance/performing-an-upgrade/index.md)
-      * [Migrating from GitHub Enterprise 11.10.x to 2.1.23](admin/upgrading-your-instance/performing-an-upgrade/migrating-from-github-enterprise-1110x-to-2123.md)
       * [Upgrading With A Hotpatch](admin/upgrading-your-instance/performing-an-upgrade/upgrading-with-a-hotpatch.md)
       * [Upgrading With An Upgrade Package](admin/upgrading-your-instance/performing-an-upgrade/upgrading-with-an-upgrade-package.md)
     - Preparing To Upgrade
@@ -1851,6 +1850,7 @@
       * [Prioritizing Dependabot And Code Scanning Alerts Using Production Context](code-security/tutorials/secure-your-organization/prioritize-alerts-in-production-code.md)
       * [Protecting Against Security Threats](code-security/tutorials/secure-your-organization/protect-against-threats.md)
       * [Responding To A Security Incident](code-security/tutorials/secure-your-organization/respond-to-a-security-incident.md)
+      * [Responding When A Dependency Or Git Hub Action You Use Is Compromised](code-security/tutorials/secure-your-organization/supply-chain-compromise.md)
     - Trialing Github Advanced Security
       * [Enabling Security Features In Your Trial](code-security/tutorials/trialing-github-advanced-security/enable-security-features-trial.md)
       * [Exploring your enterprise trial of {% data variables.product.prodname_GH_code_security_always %}](code-security/tutorials/trialing-github-advanced-security/explore-trial-code-scanning.md)
@@ -2240,6 +2240,7 @@
         - Review Activity
           * [Reviewing Activity Related To Git Hub Copilot In Your Organization](copilot/how-tos/administer-copilot/manage-for-organization/review-activity/index.md)
           * [Reviewing User Activity Data For Git Hub Copilot In Your Organization](copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data.md)
+        * [Configuring Plugins For Organization Teams](copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams.md)
         * [Configuring Runners For Git Hub Copilot Cloud Agent In Your Organization](copilot/how-tos/administer-copilot/manage-for-organization/configure-runner-for-coding-agent.md)
         * [Enabling Git Hub Copilot Code Review In Your Organization](copilot/how-tos/administer-copilot/manage-for-organization/enable-copilot-code-review.md)
         * [Enabling Custom Models For Git Hub Copilot In Your Organization](copilot/how-tos/administer-copilot/manage-for-organization/enable-custom-models.md)
@@ -2777,6 +2778,7 @@
     * [Using Multiple Accounts In Git Hub Desktop](desktop/installing-and-authenticating-to-github-desktop/using-multiple-accounts-in-github-desktop.md)
   - Making Changes In A Branch
     * [Committing And Reviewing Changes To Your Project In Git Hub Desktop](desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop.md)
+    * [Committing Changes With Git Hub Copilot In Git Hub Desktop](desktop/making-changes-in-a-branch/committing-changes-with-github-copilot-in-github-desktop.md)
     * [Making Changes In A Branch](desktop/making-changes-in-a-branch/index.md)
     * [Managing Branches In Git Hub Desktop](desktop/making-changes-in-a-branch/managing-branches-in-github-desktop.md)
     * [Managing Worktrees In Git Hub Desktop](desktop/making-changes-in-a-branch/managing-worktrees-in-github-desktop.md)
