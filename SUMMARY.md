@@ -1825,6 +1825,7 @@
       * [Participating In A Code Security Campaign](code-security/tutorials/manage-security-alerts/best-practices-for-participating-in-a-security-campaign.md)
       * [Manage Security Alerts](code-security/tutorials/manage-security-alerts/index.md)
       * [Prioritizing Dependabot Alerts Using Metrics](code-security/tutorials/manage-security-alerts/prioritizing-dependabot-alerts-using-metrics.md)
+      * [Reviewing Agentic Autofix Pull Requests](code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests.md)
     - Remediate Leaked Secrets
       * [Assessing The Impact Of Git Hub Secret Protection](code-security/tutorials/remediate-leaked-secrets/assessing-ghsp-impact.md)
       * [Calculating The Cost Savings Of Push Protection](code-security/tutorials/remediate-leaked-secrets/calculate-cost-savings.md)
@@ -2509,6 +2510,7 @@
       * [Using Automations In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/using-automations.md)
       * [Viewing And Fixing Security Alerts In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/view-and-fix-security-alerts.md)
       * [Working With Canvas Extensions In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/working-with-canvas-extensions.md)
+      * [Creating And Editing Office Files In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/working-with-office-files.md)
       * [Working With Projects In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/working-with-projects.md)
     - Manage And Track Spending
       * [Manage And Monitor Spending For Git Hub Copilot](copilot/how-tos/manage-and-track-spending/index.md)
