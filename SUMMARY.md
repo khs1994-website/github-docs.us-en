@@ -824,6 +824,7 @@
     * [System Overview](admin/overview/system-overview.md)
   - Troubleshooting Your Instance
     - Troubleshooting Github Actions Configuration And Services
+      * [Configuration run fails while initializing {% data variables.product.prodname_actions %}](admin/troubleshooting-your-instance/troubleshooting-github-actions-configuration-and-services/actions-initialization-fails.md)
       * [Troubleshooting {% data variables.product.prodname_actions %} configuration and services](admin/troubleshooting-your-instance/troubleshooting-github-actions-configuration-and-services/index.md)
       * [{% data variables.product.prodname_actions %} failures from a stalled notification task](admin/troubleshooting-your-instance/troubleshooting-github-actions-configuration-and-services/stalled-notification-task.md)
     - Troubleshooting Github Actions Data And Database Health
@@ -2159,6 +2160,7 @@
       * [About Git Hub Copilot Memory](copilot/concepts/prompting-and-context/copilot-memory.md)
       * [Custom Instructions For Git Hub Copilot](copilot/concepts/prompting-and-context/custom-instructions.md)
       * [Prompting And Context For Git Hub Copilot](copilot/concepts/prompting-and-context/index.md)
+      * [{% data variables.copilot.copilot_ptc_caps %} for {% data variables.product.prodname_copilot %}](copilot/concepts/prompting-and-context/programmatic-tool-calling.md)
       * [Prompt Engineering For Git Hub Copilot](copilot/concepts/prompting-and-context/prompt-engineering.md)
       * [Prompt Files For Git Hub Copilot](copilot/concepts/prompting-and-context/prompt-files.md)
       * [Indexing Repositories For Git Hub Copilot](copilot/concepts/prompting-and-context/repository-indexing.md)
@@ -2627,6 +2629,11 @@
     * [Responsible Use Of Git Hub Copilot Features](copilot/responsible-use/index.md)
     * [Application Card Git Hub Copilot Inline Suggestions](copilot/responsible-use/inline-suggestions.md)
   - Tutorials
+    - Automate Workflows
+      * [Automate Workflows](copilot/tutorials/automate-workflows/index.md)
+      * [Rewrite A Large App In A New Language With AI](copilot/tutorials/automate-workflows/modernize-legacy-code.md)
+      * [Keep CI Fast With A Continuous Agent Loop](copilot/tutorials/automate-workflows/speed-up-ci.md)
+      * [Let AI Test Your Web App And Fix What It Finds](copilot/tutorials/automate-workflows/test-and-fix-your-app.md)
     - Budgets
       * [Getting Started With Budget Controls](copilot/tutorials/budgets/getting-started-with-budget-controls.md)
       * [Setting Up And Optimizing Budgets](copilot/tutorials/budgets/index.md)
