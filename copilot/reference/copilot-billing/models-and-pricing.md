@@ -33,7 +33,7 @@ All prices are **per 1 million tokens**.
 
 {% data reusables.copilot.extended-context-pricing %}
 
-{% data variables.copilot.gpt_56_sol %}, {% data variables.copilot.gpt_56_luna %}, {% data variables.copilot.gpt_6_astra %}, {% data variables.copilot.gpt_6_luna %}, {% data variables.copilot.gpt_6_sol %}, {% data variables.copilot.gpt_61_sol %}, {% data variables.copilot.gpt_61_terra %}, {% data variables.copilot.gpt_62_astra %}, and {% data variables.copilot.gpt_62_sol %} include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
+{% data variables.copilot.gpt_56_sol %}, {% data variables.copilot.gpt_56_luna %}, {% data variables.copilot.gpt_6_astra %}, {% data variables.copilot.gpt_6_luna %}, {% data variables.copilot.gpt_6_sol %}, {% data variables.copilot.gpt_61_sol %}, {% data variables.copilot.gpt_61_terra %}, {% data variables.copilot.gpt_62_astra %}, {% data variables.copilot.gpt_62_sol %}, and {% data variables.copilot.gpt_63_astra %} include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
 
 <div class="table-nowrap-first-column" role="region" aria-label="OpenAI model pricing" tabindex="0">
 
@@ -152,6 +152,8 @@ Each code review is billed in two ways: token consumption is billed in {% data v
 The number of {% data variables.product.prodname_ai_credits_short %} a review consumes depends on the review effort level. The following table shows estimated {% data variables.product.prodname_ai_credits_short %} consumption per review, which you can use to plan for costs.
 
 {% data reusables.copilot.code-review.estimated-consumption %}
+
+If you enable {% data variables.product.prodname_secret_protection_ai_scan %} for {% data variables.copilot.copilot_code-review_short %}, the {% data variables.product.prodname_secret_scanning %} component consumes additional {% data variables.product.prodname_secret_protection %} {% data variables.product.prodname_ai_credits_short %}. For an estimate, see [AUTOTITLE](/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-secret-detection-consumption).
 
 {% data variables.product.prodname_actions %} minutes are attributed to the repository, and from there to the enterprise or cost center where applicable. For requests associated with organization members who have paid {% data variables.product.prodname_copilot_short %} licenses, {% data variables.product.prodname_ai_credits_short %} are charged to the member or organization, depending on how the **Choose how members with a {% data variables.product.prodname_copilot_short %} license are billed** policy is configured.
 

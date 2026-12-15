@@ -709,6 +709,7 @@
     * [Identity And Access Management](admin/managing-iam/index.md)
   - Managing Your Enterprise Account
     * [Changing The URL For Your Enterprise](admin/managing-your-enterprise-account/changing-the-url-for-your-enterprise.md)
+    * [Configuring A Security Contact For Your Enterprise](admin/managing-your-enterprise-account/configuring-a-security-contact-for-your-enterprise.md)
     * [Configuring User Display Names For Your Enterprise](admin/managing-your-enterprise-account/configuring-user-display-names-for-your-enterprise.md)
     * [Creating A README For An Enterprise](admin/managing-your-enterprise-account/creating-a-readme-for-an-enterprise.md)
     * [Creating An Enterprise Account](admin/managing-your-enterprise-account/creating-an-enterprise-account.md)
@@ -2088,7 +2089,7 @@
         * [Remote control of {% data variables.copilot.copilot_cli %} sessions](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-remote-control.md)
         * [Allowing Git Hub Copilot To Work Autonomously](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/autopilot.md)
         * [About Browser Use In Git Hub Copilot](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use.md)
-        * [Git Hub Copilot Code Review](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review.md)
+        * [Agentic Code Review](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review.md)
         * [About Computer Use In Git Hub Copilot](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use.md)
         * [Copilot CLI In Git Hub Actions](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/copilot-cli-in-github-actions.md)
         * [Dynamic Workflows](copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows.md)
@@ -2269,6 +2270,7 @@
       * [Configuring Local Sandbox Settings](copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings.md)
       * [Managing Cloud Sandboxes For Your Organization Or Enterprise](copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization.md)
       * [Cloud And Local Sandboxes For Git Hub Copilot](copilot/how-tos/cloud-and-local-sandboxes/index.md)
+      * [Inspecting And Testing Copilot S Work In A Cloud Sandbox](copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox.md)
       * [Using Local Sandboxing](copilot/how-tos/cloud-and-local-sandboxes/using-local-sandboxing.md)
     - Configure Content Exclusion
       * [Excluding Content From Git Hub Copilot](copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot.md)
@@ -2361,6 +2363,7 @@
         * [Set up {% data variables.product.prodname_copilot_short %}](copilot/how-tos/copilot-in-your-ide/set-up-copilot/index.md)
         * [Installing The Git Hub Copilot Extension In Your Environment](copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension.md)
       - Use Copilot Agents
+        * [Requesting An Agentic Code Review In Your IDE](copilot/how-tos/copilot-in-your-ide/use-copilot-agents/agentic-code-review.md)
         * [Using Git Hub Copilot In Your IDE To Interact With Your Browser](copilot/how-tos/copilot-in-your-ide/use-copilot-agents/browser-use.md)
         * [Use {% data variables.product.prodname_copilot_short %} agents](copilot/how-tos/copilot-in-your-ide/use-copilot-agents/index.md)
         * [Using Agent Mode In Your IDE](copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode.md)
@@ -2400,6 +2403,7 @@
         - Customize Cloud Agent
           * [Adding agent skills for {% data variables.product.prodname_copilot %}](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills.md)
           * [Configure Secrets And Variables For Copilot Cloud Agent](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/configure-secrets-and-variables.md)
+          * [Connecting Copilot Cloud Sandboxes To Your Private Network](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/connect-to-a-private-network.md)
           * [Creating A Custom Environment For Agents](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-a-custom-environment.md)
           * [Creating custom agents for {% data variables.copilot.copilot_cloud_agent %}](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents.md)
           * [Configure The Development Environment For Agents On Git Hub Actions](copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment.md)
@@ -2422,6 +2426,7 @@
           * [Access Git Hub Copilot For Free As A Student](copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students.md)
           * [Access Copilot Pro For Free As A Teacher Or Open Source Maintainer](copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers.md)
         * [Configuring Access To AI Models In Git Hub Copilot](copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models.md)
+        * [Enabling Agent Merge Automatically With Pull Request Policies](copilot/how-tos/copilot-on-github/set-up-copilot/configure-agent-merge.md)
         * [Configuring Code Review By Git Hub Copilot](copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review.md)
         * [Configuring Runners For Git Hub Copilot Code Review](copilot/how-tos/copilot-on-github/set-up-copilot/configure-runners.md)
         * [Set up {% data variables.product.prodname_copilot_short %}](copilot/how-tos/copilot-on-github/set-up-copilot/index.md)
@@ -2501,6 +2506,7 @@
     - Github Copilot App
       * [Adding LLM Models To The Git Hub Copilot App](copilot/how-tos/github-copilot-app/add-llm-models.md)
       * [Working With Agent Sessions In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/agent-sessions.md)
+      * [Requesting An Agentic Code Review In The Git Hub Copilot App](copilot/how-tos/github-copilot-app/agentic-code-review.md)
       * [Using The Git Hub Copilot App To Interact With Your Browser](copilot/how-tos/github-copilot-app/browser-use.md)
       * [Choosing a model in the {% data variables.copilot.github_copilot_app_short %}](copilot/how-tos/github-copilot-app/choose-a-model.md)
       * [Using The Git Hub Copilot App To Interact With Desktop Applications](copilot/how-tos/github-copilot-app/computer-use.md)
@@ -2555,6 +2561,7 @@
       * [Use Git Hub Copilot Agents](copilot/how-tos/use-copilot-agents/index.md)
       * [Using Git Hub Copilot Code Review](copilot/how-tos/use-copilot-agents/use-code-review.md)
       * [Using Dynamic Workflows](copilot/how-tos/use-copilot-agents/use-dynamic-workflows.md)
+      * [Scan For Secrets In An On Demand Security Review](copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review.md)
     * [How Tos For Git Hub Copilot](copilot/how-tos/index.md)
   - Reference
     - Ai Models
@@ -2673,6 +2680,7 @@
         * [Handling Cross Cutting Concerns](copilot/tutorials/copilot-cookbook/refactor-code/handle-cross-cutting.md)
         * [Improving Code Readability And Maintainability](copilot/tutorials/copilot-cookbook/refactor-code/improve-code-readability.md)
         * [Refactor Code](copilot/tutorials/copilot-cookbook/refactor-code/index.md)
+        * [Migrating CI CD Workflows To Git Hub Actions](copilot/tutorials/copilot-cookbook/refactor-code/migrate-cicd-workflows.md)
         * [Refactoring Data Access Layers](copilot/tutorials/copilot-cookbook/refactor-code/refactor-data-access-layers.md)
         * [Refactoring To Implement A Design Pattern](copilot/tutorials/copilot-cookbook/refactor-code/refactor-design-patterns.md)
         * [Refactoring For Performance Optimization](copilot/tutorials/copilot-cookbook/refactor-code/refactor-for-optimization.md)
@@ -3029,6 +3037,11 @@
   * [{% data variables.product.prodname_cli %} documentation](github-cli/index.md)
 - Github Models
   * [Git Hub Models](github-models/index.md)
+- Github Noodles
+  * [About Git Hub Noodles](github-noodles/about-github-noodles.md)
+  * [Customizing Git Hub Noodles](github-noodles/customizing-github-noodles.md)
+  * [Git Hub Noodles Documentation](github-noodles/index.md)
+  * [Quickstart For Git Hub Noodles](github-noodles/quickstart-noodles.md)
 - [Graphql](graphql/README.md)
   - Guides
     * [Forming Calls With Graph QL](graphql/guides/forming-calls-with-graphql.md)
@@ -3650,6 +3663,7 @@
       * [Troubleshooting Required Status Checks](pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks.md)
       * [Troubleshooting Stacked Pull Requests](pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-stacked-pull-requests.md)
     - Review Pull Requests
+      * [Adding Artifacts To A Pull Request](pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request.md)
       * [Approving A Pull Request With Required Reviews](pull-requests/how-tos/review-pull-requests/approving-a-pull-request-with-required-reviews.md)
       * [Checking Out Pull Requests Locally](pull-requests/how-tos/review-pull-requests/checking-out-pull-requests-locally.md)
       * [Commenting On A Pull Request](pull-requests/how-tos/review-pull-requests/commenting-on-a-pull-request.md)
@@ -3677,6 +3691,7 @@
     * [Reference For Pull Requests](pull-requests/reference/index.md)
     * [Managing And Standardizing Pull Requests](pull-requests/reference/managing-and-standardizing-pull-requests.md)
     * [Merge Conflicts](pull-requests/reference/merge-conflicts.md)
+    * [Pull Request Artifacts](pull-requests/reference/pull-request-artifacts.md)
     * [Pull Request Merges](pull-requests/reference/pull-request-merges.md)
     * [Pull Request Reviews](pull-requests/reference/pull-request-reviews.md)
     * [Pull Requests](pull-requests/reference/pull-requests.md)
@@ -3751,6 +3766,7 @@
     - Customizing Your Repository
       * [About CITATION Files](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files.md)
       * [About Code Owners](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners.md)
+      * [About .github directories and repositories](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories.md)
       * [About The Repository README File](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes.md)
       * [About Repository Languages](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages.md)
       * [Classifying Your Repository With Topics](repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics.md)
@@ -4110,6 +4126,7 @@
     * [REST API Endpoints For Project Views](rest/projects/views.md)
   - Pulls
     * [REST API Endpoints For Agent Merge](rest/pulls/agent-merge.md)
+    * [REST API Endpoints For Pull Request Artifacts](rest/pulls/artifacts.md)
     * [REST API Endpoints For Pull Request Review Comments](rest/pulls/comments.md)
     * [REST API Endpoints For Copilot Code Review](rest/pulls/copilot-code-review.md)
     * [REST API Endpoints For Pull Requests](rest/pulls/pulls.md)
@@ -4283,6 +4300,9 @@
     * [Git Hub General Privacy Statement](site-policy/privacy-policies/github-general-privacy-statement.md)
     * [Git Hub Subprocessors](site-policy/privacy-policies/github-subprocessors.md)
     * [Privacy Policies](site-policy/privacy-policies/index.md)
+  - Promotional Discount Terms
+    * [Copilot Code Review Holiday Offer 30 Off Automatic Adaptive Reviews](site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026.md)
+    * [Promotional Discount Terms](site-policy/promotional-discount-terms/index.md)
   - Security Policies
     * [Coordinated Disclosure Of Security Vulnerabilities](site-policy/security-policies/coordinated-disclosure-of-security-vulnerabilities.md)
     * [Git Hub Bug Bounty Program Legal Safe Harbor](site-policy/security-policies/github-bug-bounty-program-legal-safe-harbor.md)
