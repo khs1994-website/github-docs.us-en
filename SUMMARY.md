@@ -2225,6 +2225,7 @@
           * [Using Enterprise Managed Settings For Git Hub Copilot](copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/index.md)
           * [Managing Plugin Marketplaces And Plugins With Enterprise Managed Settings](copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/manage-plugin-marketplaces-and-plugins.md)
           * [Overriding Enterprise Managed Settings For Enterprise Teams](copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/override-settings-for-teams.md)
+          * [Scoping And Testing Enterprise Managed Settings With Enterprise Teams](copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/scope-and-test-settings-for-teams.md)
         * [Enabling Custom Models For Git Hub Copilot In Your Enterprise](copilot/how-tos/administer-copilot/manage-for-enterprise/enable-custom-models.md)
         * [Managing Git Hub Copilot In Your Enterprise](copilot/how-tos/administer-copilot/manage-for-enterprise/index.md)
         * [Managing Availability Of Models In Your Enterprise](copilot/how-tos/administer-copilot/manage-for-enterprise/manage-availability-of-default-models.md)
