@@ -3979,6 +3979,7 @@
     * [REST API endpoints for {% data variables.product.prodname_dependabot %} repository access](rest/dependabot/repository-access.md)
     * [REST API endpoints for {% data variables.product.prodname_dependabot %} runner settings](rest/dependabot/runner-settings.md)
     * [REST API Endpoints For Dependabot Secrets](rest/dependabot/secrets.md)
+    * [REST API endpoints for {% data variables.product.prodname_dependabot %} updates](rest/dependabot/updates.md)
   - Dependency Graph
     * [REST API Endpoints For Dependency Review](rest/dependency-graph/dependency-review.md)
     * [REST API Endpoints For Dependency Submission](rest/dependency-graph/dependency-submission.md)
