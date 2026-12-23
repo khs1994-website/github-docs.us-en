@@ -75,6 +75,7 @@
     * [Personal Dashboard](account-and-profile/reference/personal-dashboard.md)
     * [Profile Contributions Reference](account-and-profile/reference/profile-contributions-reference.md)
     * [Profile Reference](account-and-profile/reference/profile-reference.md)
+    * [Reserved Usernames And Organization Names](account-and-profile/reference/reserved-usernames-and-organization-names.md)
     * [Username Reference](account-and-profile/reference/username-reference.md)
   - Tutorials
     * [Tutorials For Your Git Hub Account And Profile](account-and-profile/tutorials/index.md)
@@ -576,7 +577,6 @@
       * [Identifying The Roles Required By Your Enterprise](admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/identify-role-requirements.md)
       * [Managing Roles In Your Enterprise](admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/index.md)
     - Managing Users In Your Enterprise
-      * [About Reserved Usernames For Git Hub Enterprise Server](admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/about-reserved-usernames-for-github-enterprise-server.md)
       * [Adding Users To Your Enterprise](admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/add-users.md)
       * [Auditing SSH Keys](admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/auditing-ssh-keys.md)
       * [Auditing Users Across Your Enterprise](admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/auditing-users-across-your-enterprise.md)
