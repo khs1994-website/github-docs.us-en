@@ -833,6 +833,7 @@
       * [Troubleshooting {% data variables.product.prodname_actions %} data and database health](admin/troubleshooting-your-instance/troubleshooting-github-actions-data-and-database-health/index.md)
       * [Truncating MSSQL Transaction Logs](admin/troubleshooting-your-instance/troubleshooting-github-actions-data-and-database-health/truncating-mssql-transaction-logs.md)
     - Troubleshooting High Availability And Replication
+      * [Alambic Replication Behind Because Of An Incorrect Replica Count](admin/troubleshooting-your-instance/troubleshooting-high-availability-and-replication/alambic-replication-behind-because-of-an-incorrect-replica-count.md)
       * [Git Replication Out Of Sync Because Of A Retired Node](admin/troubleshooting-your-instance/troubleshooting-high-availability-and-replication/git-replication-out-of-sync-because-of-a-retired-node.md)
       * [Troubleshooting High Availability And Replication](admin/troubleshooting-your-instance/troubleshooting-high-availability-and-replication/index.md)
     - Troubleshooting Instance Configuration
@@ -841,6 +842,10 @@
     - Troubleshooting Instance Services And Availability
       * [Troubleshooting Instance Services And Availability](admin/troubleshooting-your-instance/troubleshooting-instance-services-and-availability/index.md)
       * [SSH Connections Reset By A Network Device](admin/troubleshooting-your-instance/troubleshooting-instance-services-and-availability/ssh-connections-reset-by-a-network-device.md)
+    - Troubleshooting Performance And Capacity
+      * [Git Operations Delayed By Git Rate Limiting](admin/troubleshooting-your-instance/troubleshooting-performance-and-capacity/git-operations-delayed-by-git-rate-limiting.md)
+      * [Troubleshooting Performance And Capacity](admin/troubleshooting-your-instance/troubleshooting-performance-and-capacity/index.md)
+      * [Memory Too Low For The Number Of CP Us](admin/troubleshooting-your-instance/troubleshooting-performance-and-capacity/memory-too-low-for-the-number-of-cpus.md)
     - Troubleshooting Search Webhooks And Background Jobs
       * [Troubleshooting Search Webhooks And Background Jobs](admin/troubleshooting-your-instance/troubleshooting-search-webhooks-and-background-jobs/index.md)
       * [Webhook Deliveries Stuck In The Job Queue](admin/troubleshooting-your-instance/troubleshooting-search-webhooks-and-background-jobs/webhook-deliveries-stuck-in-the-job-queue.md)
